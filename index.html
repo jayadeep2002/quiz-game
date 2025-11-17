@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Science & C Programming Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="welcome-screen" class="screen">
+            <h1>Welcome to the Computer Science Quiz Game</h1>
+            <div class="rules">
+                <h2>Game Rules:</h2>
+                <ul>
+                    <li><strong>Level 1 (Easy - Basics):</strong> 10 questions. **Need 7 correct** to advance.</li>
+                    <li><strong>Level 2 (Medium - CS & C Basics):</strong> 5 questions. **Need 4 correct** to advance.</li>
+                    <li><strong>Level 3 (Hard - C Programming):</strong> 3 questions. **Must get all 3 correct** to win!</li>
+                </ul>
+            </div>
+            <button id="start-btn" class="btn">Start Quiz</button>
+        </div>
+
+        <div id="quiz-screen" class="screen hidden">
+            <div class="header">
+                <div id="level-display">Level: <span id="current-level">1 (Easy)</span></div>
+                <div>Score (Level): <span id="level-score">0</span> / <span id="level-required">7</span></div>
+                <div>Question: <span id="question-num">1</span>/<span id="total-questions">10</span></div>
+                <div id="timer">Time: 20s</div>
+            </div>
+            
+            <div id="question-container">
+                <h2 id="question">Question goes here</h2>
+                <div id="options-container" class="options-grid">
+                    </div>
+            </div>
+            
+            <div id="feedback" class="feedback"></div>
+            <button id="next-btn" class="btn hidden">Next Question</button>
+        </div>
+
+        <div id="result-screen" class="screen hidden">
+            <h1 id="result-title">Quiz Complete!</h1>
+            <div id="result-details"></div>
+            <button id="restart-btn" class="btn">Play Again</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
